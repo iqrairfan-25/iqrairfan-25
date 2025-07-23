@@ -1,16 +1,18 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Iqra Irfan </h1>
 
-<!--
-**iqrairfan-25/iqrairfan-25** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Freshman BS Artificial Intelligence student at Bahria University, Karachi
 
-Here are some ideas to get you started:
+### About Me
+- Currently mastering C++, Java, Python and exploring AI fundamentals
+- Building projects to strengthen my programming foundation
+- Open to collaborate on beginner-friendly projects
+- Recently built: [Text Prediction App](https://github.com/iqrairfan-25/MarkovTextPrediction)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Languages
+![C++](https://go-skill-icons.vercel.app/api/icons?i=cpp)
+![Java](https://go-skill-icons.vercel.app/api/icons?i=java)
+![Python](https://go-skill-icons.vercel.app/api/icons?i=python)
+
+### Let's Connect
+<a href="mailto:irfaairfan25@gmail.com">![Gmail](https://go-skill-icons.vercel.app/api/icons?i=gmail)</a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/iqra-irfan-86093a374/">![LinkedIn](https://go-skill-icons.vercel.app/api/icons?i=linkedin)</a>&nbsp;&nbsp;
