@@ -3,8 +3,8 @@
 🎓 Freshman BS Computer Science student at HITMS, Hyderabad
 
 ### About Me
-- Currently mastering C++, Java, Python and exploring CS fundamentals
-- Building projects to strengthen my programming foundation
+- Currently mastering C++, Java, Python, JS(ES6+), React js, Node Express and exploring CS fundamentals
+- Building projects on to strengthen my programming foundation
 - Open to collaborate on beginner-friendly projects
 - Recently built: [Text Prediction App](https://github.com/iqrairfan-25/MarkovTextPrediction)
 
@@ -12,6 +12,7 @@
 ![C++](https://go-skill-icons.vercel.app/api/icons?i=cpp)
 ![Java](https://go-skill-icons.vercel.app/api/icons?i=java)
 ![Python](https://go-skill-icons.vercel.app/api/icons?i=python)
+
 
 ### Let's Connect
 <a href="mailto:irfaairfan25@gmail.com">![Gmail](https://go-skill-icons.vercel.app/api/icons?i=gmail)</a>&nbsp;&nbsp;
