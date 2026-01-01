@@ -1,9 +1,9 @@
 <h1 align="center">Hi 👋, I'm Iqra Irfan </h1>
 
-🎓 Freshman BS Artificial Intelligence student at Bahria University, Karachi
+🎓 Freshman BS Computer Science student at HITMS, Hyderabad
 
 ### About Me
-- Currently mastering C++, Java, Python and exploring AI fundamentals
+- Currently mastering C++, Java, Python and exploring CS fundamentals
 - Building projects to strengthen my programming foundation
 - Open to collaborate on beginner-friendly projects
 - Recently built: [Text Prediction App](https://github.com/iqrairfan-25/MarkovTextPrediction)
