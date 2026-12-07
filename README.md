@@ -6,7 +6,7 @@
 - Currently mastering C++, Java, Python, JS(ES6+), React js, Node Express and exploring CS fundamentals
 - Building projects on to strengthen my programming foundation
 - Open to collaborate on beginner-friendly projects
-- Recently built: [Text Prediction App](https://github.com/iqrairfan-25/MarkovTextPrediction)
+- Recently built: [PINSPIRE]((https://github.com/iqrairfan-25/pinSpire))
 
 ### Languages
 ![C++](https://go-skill-icons.vercel.app/api/icons?i=cpp)
