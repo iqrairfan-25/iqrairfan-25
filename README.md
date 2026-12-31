@@ -7,12 +7,13 @@
 - Building projects to strengthen my programming foundation
 - Open to collaborating on beginner-friendly projects
 - Recently built: [PINSPIRE](https://github.com/iqrairfan-25/pinSpire)
-
 ### Languages
-[https://go-skill-icons.vercel.app/api/icons?i=cpp]
-[https://go-skill-icons.vercel.app/api/icons?i=java]
-[https://go-skill-icons.vercel.app/api/icons?i=python]
+[https://skillicons.dev/icons?i=cpp,java,python]
 
 ### Let's Connect
-[[https://go-skill-icons.vercel.app/api/icons?i=gmail]](mailto:irfaairfan25@gmail.com)
-[[https://go-skill-icons.vercel.app/api/icons?i=linkedin]](https://www.linkedin.com/in/iqra-irfan-86093a374/)
+<a href="mailto:irfaairfan25@gmail.com">
+  <img src="https://skillicons.dev/icons?i=gmail" width="42" alt="Gmail" />
+</a>&nbsp;&nbsp;
+<a href="https://www.linkedin.com/in/iqra-irfan-86093a374/">
+  <img src="https://skillicons.dev/icons?i=linkedin" width="42" alt="LinkedIn" />
+</a>
